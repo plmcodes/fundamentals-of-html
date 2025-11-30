@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms-one</title>
+    <style>body { 
+        background-color: black;
+        color: white;
+    }
+    </style>
+</head>
+<body>
+    <h1>forms in html</h1>
+    <form action="url" method="GET"
+     accept-charset="UTF-8" autocomplete="off" 
+     enctype="multipart/form-data">
+        <label for="first-name">first-name</label>
+        <br>
+        <input type="text" placeholder="first-name" id="first-name">
+        <br>
+        <br>
+        <label for="last-name">last-name</label>
+        <input type="text" placeholder="last-name" id="last-name"></input>
+        <input type="reset" value="reset">
+        
+        <input type="email" name="" id="">
+        <select name="editors" multiple>
+            <option value="vscode">
+                vscode
+            </option>
+            <option value="vim">
+                 vim
+            </option>
+        </select>
+
+        <input list="editors" name="editor">
+        <datalist id="editors">
+             <option value="vscode">
+                vscode
+            </option>
+            <option value="vim">
+                 vim
+            </option>
+             <option value="sublime">
+                sublime
+            </option>
+            <option value="vimeo">
+                 vimeo
+            </option>
+        </datalist>
+        
+        <button type="reset">done</button>
+        <input type="range">
+ 
+    </form>
+    
+</body>
+</html>
